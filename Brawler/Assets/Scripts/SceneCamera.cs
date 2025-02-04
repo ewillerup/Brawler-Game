@@ -6,7 +6,6 @@ public class SceneCamera : MonoBehaviour
 
     public void OnPlayerJoined()
     {
-        Debug.Log("hiding");
         if (hideOnPlayerJoin) gameObject.SetActive(false);
     }
 }
