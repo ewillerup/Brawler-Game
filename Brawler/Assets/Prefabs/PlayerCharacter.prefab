@@ -167,13 +167,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3703137844555171528}
+  - component: {fileID: 673117189236855282}
   m_Layer: 5
   m_Name: DialogueBox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &3703137844555171528
 RectTransform:
   m_ObjectHideFlags: 0
@@ -195,6 +196,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 1920, y: 300}
   m_Pivot: {x: 0.5, y: 0}
+--- !u!114 &673117189236855282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808761468230138655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 307b82ab346710a46961f2fb29993d91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &985922172103080531
 GameObject:
   m_ObjectHideFlags: 0
@@ -279,6 +292,7 @@ GameObject:
   - component: {fileID: 587282266095986618}
   - component: {fileID: 4922060152575894579}
   - component: {fileID: 6262551124005733377}
+  - component: {fileID: 7183095907575128235}
   m_Layer: 0
   m_Name: PlayerCharacter
   m_TagString: Untagged
@@ -345,6 +359,7 @@ MonoBehaviour:
   moveSpeed: 5
   pushPower: 1
   gravity: -10
+  facingDirection: 0
 --- !u!114 &6262551124005733377
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -495,6 +510,18 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 3756692778633364289}
+--- !u!114 &7183095907575128235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1136797409973950164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29fa94845219c1645ae6134516a7cd9e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1670216591420005073
 GameObject:
   m_ObjectHideFlags: 0
@@ -737,7 +764,7 @@ GameObject:
   - component: {fileID: 4971585769755888251}
   - component: {fileID: 14699081081254031}
   m_Layer: 5
-  m_Name: NameText
+  m_Name: NameplateText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1125,7 +1152,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &8360641108279023271
 Transform:
   m_ObjectHideFlags: 0
@@ -1571,7 +1598,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8963895839009896464}
-  m_Enabled: 0
+  m_Enabled: 1
 --- !u!114 &3749327903871035798
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -9,6 +9,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 5.0f;
     [SerializeField] private float pushPower = 4.7f;
     [SerializeField] private float gravity = -10f;
+    [HideInInspector] public float facingDirection;
 
     private void Start() {
         cc = GetComponent<CharacterController>();
@@ -20,6 +21,7 @@ public class PlayerMovement : MonoBehaviour
     {
         var inputValue = context.ReadValue<Vector2>();
         moveVector = new Vector3(inputValue.x * moveSpeed, 0, inputValue.y * moveSpeed);
+        facingDirection = Mathf.Atan2(inputValue.x, inputValue.y) * Mathf.Rad2Deg;
     }
 
     private void Update()

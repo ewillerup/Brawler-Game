@@ -59,6 +59,7 @@ public class PlayerShooting : MonoBehaviour
                 }
             } else {
                 // player shot without aiming. interact with something?
+                GetComponentInParent<PlayerInteract>().SendInteractRay();
             }
         }
     }
