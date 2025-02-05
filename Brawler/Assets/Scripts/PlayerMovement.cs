@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
+using System.Linq;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -22,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        // apply gravity
         if (!cc.isGrounded) { 
             moveVector.y += gravity;
         } else {
@@ -35,22 +38,30 @@ public class PlayerMovement : MonoBehaviour
     {
         Rigidbody body = hit.collider.attachedRigidbody;
 
-        // no rigidbody
-        if (body == null || body.isKinematic)
-        {
-            return;
-        }
+        // no rigidbody nullref catch
+        if (body == null || body.isKinematic) return;
 
         // We dont want to push objects below us
-        if (hit.moveDirection.y < -0.3)
-        {
-            return;
-        }
+        if (hit.moveDirection.y < -0.3) return;
 
-        // Calculate push direction from move direction,
         // we only push objects to the sides never up and down
         Vector3 pushDir = new Vector3(hit.moveDirection.x, 0, hit.moveDirection.z);
         body.linearVelocity = pushDir * (moveSpeed * pushPower) / (body.mass * 0.05f + 1);
-        // body.AddForce(pushDir * pushPower);
+    }
+
+    public void ControllerVibration(float duration, float intensityLeft, float intensityRight = -1)
+    {
+        if (intensityRight == -1) intensityRight = intensityLeft;
+        if (Gamepad.current != null)
+        {
+            StartCoroutine(Vibrate(duration, intensityLeft, intensityRight));
+        }
+    }
+
+    private IEnumerator Vibrate(float duration, float intensityLeft, float intensityRight)
+    {
+        Gamepad.current.SetMotorSpeeds(intensityLeft, intensityRight);
+        yield return new WaitForSeconds(duration);
+        Gamepad.current.SetMotorSpeeds(0, 0);
     }
 }

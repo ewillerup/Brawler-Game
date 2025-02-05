@@ -12,8 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0a29568d70484a342880a91194d03fec, type: 3}
   m_Name: SingleShooterSimple
   m_EditorClassIdentifier: 
+  projectilePrefab: {fileID: 2057822174358183171, guid: 7120bb22664cebd46a67b1342ad23895, type: 3}
+  muzzleShootFX: {fileID: 8699139078744782545, guid: a204f4a4d971c91459461e286bdb8d5b, type: 3}
+  rangeBreakFX: {fileID: 176766331176555582, guid: 452de4032a0b3bd4f8b6d96890286ceb, type: 3}
+  hitBreakFX: {fileID: 176766331176555582, guid: 452de4032a0b3bd4f8b6d96890286ceb, type: 3}
+  damage: 1
   clipSize: 3
   reloadRate: 1
-  velocity: 10
-  range: 8
+  velocity: 20
+  range: 7
   bursts: 1
+  hitForce: 100
+  breakOnHit: 1
