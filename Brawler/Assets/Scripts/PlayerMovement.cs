@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections;
 using System.Linq;
+using AlmenaraGames;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -9,6 +10,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 5.0f;
     [SerializeField] private float pushPower = 4.7f;
     [SerializeField] private float gravity = -10f;
+    [SerializeField] private float footstepInterval = 0.4f;
+    public AudioObject footsteps;
+
+
     [HideInInspector] public float facingDirection;
 
     private void Start() {
@@ -16,12 +21,19 @@ public class PlayerMovement : MonoBehaviour
     }
 
     private Vector3 moveVector;
+    private bool isMoving = false;
 
     public void OnMove(InputAction.CallbackContext context)
     {
         var inputValue = context.ReadValue<Vector2>();
         moveVector = new Vector3(inputValue.x * moveSpeed, 0, inputValue.y * moveSpeed);
         facingDirection = Mathf.Atan2(inputValue.x, inputValue.y) * Mathf.Rad2Deg;
+
+        if (Mathf.Atan2(inputValue.x, inputValue.y) > 0) {
+            isMoving = true;
+        } else {
+            isMoving = false;
+        }
     }
 
     private void Update()
@@ -34,6 +46,12 @@ public class PlayerMovement : MonoBehaviour
         }
 
         cc.Move(moveVector * Time.deltaTime);
+        
+        // footstep sounds
+        // if (walking && cc.isGrounded && Time.time >= nextFootstepTime) {
+        //     MultiAudioManager.PlayAudioObject(footsteps, transform.position);
+        //     nextFootstepTime = Time.time + footstepInterval;
+        // }
     }
 
     private void OnControllerColliderHit(ControllerColliderHit hit)

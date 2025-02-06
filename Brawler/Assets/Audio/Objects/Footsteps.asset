@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50a63b358e82d544c8f9d76f1200875d, type: 3}
+  m_Name: Footsteps
+  m_EditorClassIdentifier: 
+  identifier: 
+  clips:
+  - {fileID: 8300000, guid: 0d6a697c36b059e47b952ebefb049248, type: 3}
+  - {fileID: 8300000, guid: 389d8e4489ff9fe4ea40e31af3fb60da, type: 3}
+  - {fileID: 8300000, guid: 3deebaa5d51096142bbcebc8a8de7f1d, type: 3}
+  - {fileID: 8300000, guid: 5589efd2cda8ef3478737b0d6985a46f, type: 3}
+  - {fileID: 8300000, guid: 931c4d265a5055f409fe3ca1b7561dd4, type: 3}
+  - {fileID: 8300000, guid: 0a03227c04c2fcd4c83589f13d2ce91d, type: 3}
+  - {fileID: 8300000, guid: 73e0492dc46f996448262f9798e192c6, type: 3}
+  - {fileID: 8300000, guid: 83d8107e1cd924d469b8eb112ad4f321, type: 3}
+  - {fileID: 8300000, guid: 6242831dcefbf794d8e4eb6e25207828, type: 3}
+  - {fileID: 8300000, guid: ff54938e0f79cae46bdf24695390ccbf, type: 3}
+  - {fileID: 8300000, guid: 69e30944e0dd0e74c98127f99378769b, type: 3}
+  - {fileID: 8300000, guid: 65cfd2e1b4bfd7e429447e367ee8e6b3, type: 3}
+  - {fileID: 8300000, guid: a15e763a56edc2c4aaf6508d846e2fdd, type: 3}
+  - {fileID: 8300000, guid: fff812ada8ec4cf47a485ee7e2c42816, type: 3}
+  - {fileID: 8300000, guid: 330a8824bcb72354b8f2460b1fa74a90, type: 3}
+  - {fileID: 8300000, guid: 0ea85d683d5346f4b9094316fefe91b3, type: 3}
+  avoidPlayingSameClipTwice: 0
+  volume: 0.503
+  spread: 0
+  pitch: 1
+  spatialMode2D: 0
+  stereoPan: 0.01
+  loop: 0
+  playClipsSequentially: 0
+  priority: 128
+  maxSources: 0
+  minDistance: 1
+  maxDistance: 20
+  minPitchMultiplier: 0.905
+  maxPitchMultiplier: 1.101
+  minVolumeMultiplier: 0.8
+  maxVolumeMultiplier: 1.2
+  reverbZoneMix: 1
+  dopplerLevel: 0.25
+  volumeRolloff: 1
+  volumeRolloffCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  mixerGroup: {fileID: 243052860578643906, guid: afd35b94d3bbbd243b04402c431e6e25, type: 2}
+  spatialize: 0
+  isBGM: 0

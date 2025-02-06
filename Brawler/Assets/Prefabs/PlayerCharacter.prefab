@@ -359,6 +359,8 @@ MonoBehaviour:
   moveSpeed: 5
   pushPower: 1
   gravity: -10
+  footstepInterval: 0.4
+  footsteps: {fileID: 11400000, guid: b2852e66d71f02c4389560d27c0cc366, type: 2}
   facingDirection: 0
 --- !u!114 &6262551124005733377
 MonoBehaviour:
@@ -1516,8 +1518,8 @@ GameObject:
   m_Component:
   - component: {fileID: 5842677867161791681}
   - component: {fileID: 3756692778633364289}
-  - component: {fileID: 5998156003695973529}
   - component: {fileID: 3749327903871035798}
+  - component: {fileID: 8776601846406761480}
   m_Layer: 0
   m_Name: Camera
   m_TagString: MainCamera
@@ -1550,7 +1552,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0.56559277, g: 0.6464786, b: 0.7735849, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -1591,14 +1593,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &5998156003695973529
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8963895839009896464}
-  m_Enabled: 1
 --- !u!114 &3749327903871035798
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1643,3 +1637,21 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!114 &8776601846406761480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963895839009896464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6ea08d60a603164e83c1fb75543763e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  LocalOffset: 0
+  OverrideForward: {x: 0, y: 0, z: 0}
+  LocalForward: 0
+  ReverbPreset: 0
+  useReverbZones: 1
