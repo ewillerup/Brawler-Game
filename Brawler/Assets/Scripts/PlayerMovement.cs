@@ -10,7 +10,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 5.0f;
     [SerializeField] private float pushPower = 4.7f;
     [SerializeField] private float gravity = -10f;
-    [SerializeField] private float footstepInterval = 0.4f;
+    // [SerializeField] private float footstepInterval = 0.4f;
     public AudioObject footsteps;
 
 
@@ -21,7 +21,7 @@ public class PlayerMovement : MonoBehaviour
     }
 
     private Vector3 moveVector;
-    private bool isMoving = false;
+    // private bool isMoving = false;
 
     public void OnMove(InputAction.CallbackContext context)
     {
@@ -30,10 +30,12 @@ public class PlayerMovement : MonoBehaviour
         facingDirection = Mathf.Atan2(inputValue.x, inputValue.y) * Mathf.Rad2Deg;
 
         if (Mathf.Atan2(inputValue.x, inputValue.y) > 0) {
-            isMoving = true;
+            // isMoving = true;
         } else {
-            isMoving = false;
+            // isMoving = false;
         }
+
+        Debug.Log(inputValue);
     }
 
     private void Update()
