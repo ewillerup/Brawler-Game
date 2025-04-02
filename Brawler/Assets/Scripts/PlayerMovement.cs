@@ -29,12 +29,6 @@ public class PlayerMovement : MonoBehaviour
         moveVector = new Vector3(inputValue.x * moveSpeed, 0, inputValue.y * moveSpeed);
         facingDirection = Mathf.Atan2(inputValue.x, inputValue.y) * Mathf.Rad2Deg;
 
-        if (Mathf.Atan2(inputValue.x, inputValue.y) > 0) {
-            // isMoving = true;
-        } else {
-            // isMoving = false;
-        }
-
         Debug.Log(inputValue);
     }
 
@@ -48,12 +42,6 @@ public class PlayerMovement : MonoBehaviour
         }
 
         cc.Move(moveVector * Time.deltaTime);
-        
-        // footstep sounds
-        // if (walking && cc.isGrounded && Time.time >= nextFootstepTime) {
-        //     MultiAudioManager.PlayAudioObject(footsteps, transform.position);
-        //     nextFootstepTime = Time.time + footstepInterval;
-        // }
     }
 
     private void OnControllerColliderHit(ControllerColliderHit hit)
