@@ -2904,9 +2904,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58a49984a511b47fd874feed968cc881, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  objectsToFollow:
-  - {fileID: 0}
-  - {fileID: 0}
+  objectsToFollow: []
 --- !u!114 &8588390691142605715
 MonoBehaviour:
   m_ObjectHideFlags: 0
