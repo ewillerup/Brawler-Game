@@ -1,27 +1,23 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections;
-using System.Linq;
-using AlmenaraGames;
 
 public class PlayerMovement : MonoBehaviour
 {
-    private CharacterController cc;
     [SerializeField] private float moveSpeed = 5.0f;
     [SerializeField] private float pushPower = 4.7f;
     [SerializeField] private float gravity = -10f;
     [SerializeField] private float footstepInterval = 0.4f;
-    public AudioObject footsteps;
-
 
     [HideInInspector] public float facingDirection;
+    private CharacterController cc;
+    private Vector3 moveVector;
+    private bool isMoving = false;
+
 
     private void Start() {
         cc = GetComponent<CharacterController>();
     }
-
-    private Vector3 moveVector;
-    private bool isMoving = false;
 
     public void OnMove(InputAction.CallbackContext context)
     {
@@ -57,8 +53,6 @@ public class PlayerMovement : MonoBehaviour
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
         Rigidbody body = hit.collider.attachedRigidbody;
-
-        // no rigidbody nullref catch
         if (body == null || body.isKinematic) return;
 
         // We dont want to push objects below us
